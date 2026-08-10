@@ -1,0 +1,68 @@
+section	key	val1	val2	val3	val4
+topbar	address	123 Beauty Street, Mumbai, India			
+topbar	phone	+91 98765 43210			
+topbar	instagram	#			
+topbar	facebook	#			
+topbar	whatsapp	https://wa.me/919876543210			
+brand	name	LUXE			
+brand	tagline	SALON & BEAUTY			
+nav	home	HOME			
+nav	about	ABOUT US			
+nav	services	SERVICES			
+nav	gallery	GALLERY			
+nav	pricing	PRICING			
+nav	blog	BLOG			
+nav	contact	CONTACT			
+hero	subtitle	LOOK GOOD, FEEL BEAUTIFUL			
+hero	title	Beauty is our			
+hero	title_accent	Passion			
+hero	description	Experience premium salon & beauty services crafted to bring out the best in you.			
+hero	cta	BOOK APPOINTMENT			
+hero	image	/images/hero-bg.jpg			
+about	subtitle	ABOUT US			
+about	title	Where Beauty Meets Excellence			
+about	description	At Luxe Salon, we believe beauty is confidence. Our expert stylists and therapists use premium products and the latest techniques to give you an unforgettable experience.			
+about	cta	LEARN MORE			
+about	image	/images/salon-interior.jpg			
+about_feature	1	EXPERT STAFF	Trained professionals with years of experience.	/images/expert-staff.png	
+about_feature	2	PREMIUM PRODUCTS	We use only top-quality products for best results.	/images/premium-products.png	
+about_feature	3	HYGIENE & SAFETY	We maintain highest standards of hygiene.	/images/hygiene.png	
+about_feature	4	EASY BOOKING	Book your appointment online in just a few clicks.	/images/booking.png	
+service	1	HAIR CARE	$50+	/images/hair-care.jpg	Treat your hair to our luxury cutting, styling, coloring, and restoration treatments. Our master stylists customize each service to match your hair type and style preferences, using organic oils and premium conditioners to keep your hair shiny and strong.
+service	2	SKIN CARE	$80+	/images/skin-care.jpg	Rejuvenate your skin with our customized facials, cleanups, and targeted dermatological treatments. Our skincare experts evaluate your skin type and design a personalized therapy session to hydrate, exfoliate, and highlight your natural radiance.
+service	3	NAIL CARE	$40+	/images/nail-care.jpg	Pamper your hands and feet with professional manicures, pedicures, and nail art. We offer high-quality gel polishes, acrylic extensions, and relaxing cuticle therapies that leave your nails beautiful, polished, and healthy.
+service	4	MAKEUP	$120+	/images/makeup.jpg	Look stunning for any occasion with our professional makeup services. From subtle bridal glow to bold party makeup, our makeup artists use high-definition premium cosmetics to create a flawless, long-lasting look that accentuates your features.
+service	5	WAXING	$35+	/images/waxing.jpg	Experience gentle, effective full body waxing for silky smooth skin. We use hypoallergenic premium waxes and post-wax soothing treatments to minimize discomfort and leave your skin feeling soft, smooth, and fully moisturized.
+service	6	LASH & BROW	$60+	/images/lash-brow.jpg	Define your eyes with our custom lash extensions, lash lifts, and professional brow shaping. We shape, tint, and extend with micro-precision to frame your face beautifully and enhance your natural eye shape.
+portfolio_item	1	Chic Haircuts	Our stylists craft stunning custom haircuts.	/images/gallery-1.jpg	
+portfolio_item	2	Flawless Makeup	HD makeup styling for gorgeous party looks.	/images/gallery-2.jpg	
+portfolio_item	3	Gel Manicure	Clean cuticles and perfect gel extensions.	/images/gallery-3.jpg	
+portfolio_item	4	Organic Facials	Hydrating facials using pure botanicals.	/images/gallery-4.jpg	
+portfolio_item	5	Wavy Styling	Voluminous curls and blowouts that last.	/images/gallery-5.jpg	
+portfolio_item	6	Modern Salon	Our serene, luxurious salon environment.	/images/gallery-6.jpg	
+pricing	title	Our Menu & Pricing			
+pricing	subtitle	PREMIUM TREATMENTS			
+pricing_item	1	Signature Haircut	$65		
+pricing_item	2	Balayage & Hair Coloring	$150		
+pricing_item	3	HydraFacial Skincare	$110		
+pricing_item	4	Bridal & HD Makeup	$200		
+pricing_item	5	Luxury Spa Pedicure	$55		
+pricing_item	6	Keratin Hair Treatment	$180		
+pricing_item	7	Eyelash Extensions	$85		
+pricing_item	8	Full Body Soothing Wax	$70		
+testimonial	1	Aisha Sharma	The absolute best salon experience! The staff is incredibly skilled, and my hair has never looked better. The luxury aesthetic of the salon makes it feel like a true retreat.	/images/avatar1.png	5
+testimonial	2	Rohan Malhotra	I highly recommend their HydraFacial. The therapist explained everything clearly, and the results were instant. Clean, hygienic, and very professional.	/images/avatar2.png	5
+testimonial	3	Priya Patel	Beautiful nail art and manicure. They paid attention to every detail and the hygiene standard is outstanding. Booking via WhatsApp was super easy.	/images/avatar3.png	5
+blog	title	Beauty Secrets & News			
+blog_post	1	5 Essential Skincare Tips for Radiant Glow	Skincare	/images/gallery-4.jpg	Discover the daily routines recommended by our skincare experts to keep your skin hydrated and glowing all year round.
+blog_post	2	The Trendiest Haircolors to Try This Season	Hair Care	/images/gallery-5.jpg	From soft balayage to bold pastels, explore the hair color trends that are making waves in the beauty industry.
+blog_post	3	How to Maintain Your Gel Nails at Home	Nail Care	/images/gallery-3.jpg	Keep your gel manicure looking fresh and avoid chipping with these simple care tips from our nail technicians.
+contact	title	Get In Touch			
+contact	subtitle	BOOK AN APPOINTMENT			
+contact	description	Ready to look and feel beautiful? Fill out the booking request form, and our coordinator will confirm your session via WhatsApp. Alternatively, feel free to call us directly.			
+contact	phone	+91 98765 43210			
+contact	email	appointments@luxesalon.com			
+contact	hours	Mon - Sat: 9:00 AM - 8:00 PM | Sunday: 10:00 AM - 6:00 PM			
+contact	map_url	https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.7967784013476!2d72.8258!3d19.076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c911fb627255%3A0xe21dfcb7fb2ef9e!2sBandram%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1625000000000!5m2!1sen!2sin			
+footer	about	Experience premium beauty services designed to celebrate your unique style. Our luxurious space, professional therapists, and organic products offer the ultimate retreat for self-care.			
+footer	copyright	© 2026 Luxe Salon & Beauty. All rights reserved.			

@@ -1,0 +1,78 @@
+.pricing {
+  background-color: var(--light-bg);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.menuGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-top: 50px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.menuItem {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  padding: 8px 0;
+  transition: var(--transition-fast);
+}
+
+.menuItem:hover {
+  transform: translateX(4px);
+}
+
+.mainRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.name {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--dark);
+  transition: var(--transition-fast);
+}
+
+.menuItem:hover .name {
+  color: var(--primary);
+}
+
+/* Dotted Line connector */
+.dots {
+  flex-grow: 1;
+  border-bottom: 1px dotted rgba(197, 165, 90, 0.4);
+  margin: 0 16px;
+  position: relative;
+  top: -4px;
+}
+
+.price {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--gold-accent);
+}
+
+.desc {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+@media (max-width: 992px) {
+  .menuGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
